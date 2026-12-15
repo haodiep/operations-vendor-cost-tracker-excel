@@ -23,7 +23,6 @@ Having previously worked on-site in purchasing and shop-floor operations before 
 ### Operational & Financial Summary Tables
 
 <img width="2738" height="1076" alt="summary" src="https://github.com/user-attachments/assets/c1c0f44f-7735-43fb-aa1c-5ace60b0705f" />
-![Uploading summary.png…]()
 
 ---
 
