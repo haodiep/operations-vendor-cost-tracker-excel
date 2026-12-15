@@ -17,10 +17,13 @@ Having previously worked on-site in purchasing and shop-floor operations before 
 ## 2. Executive Dashboard & Summary Views
 
 ### Executive Operations Dashboard
-![Executive Operations Dashboard](assets/dashboard.png)
+
+<img width="2814" height="998" alt="dashboard" src="https://github.com/user-attachments/assets/93adfcb6-9889-4430-8156-248d89a5a2fa" />
 
 ### Operational & Financial Summary Tables
-![Summary Tables](assets/summary.png)
+
+<img width="2738" height="1076" alt="summary" src="https://github.com/user-attachments/assets/c1c0f44f-7735-43fb-aa1c-5ace60b0705f" />
+![Uploading summary.png…]()
 
 ---
 
