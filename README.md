@@ -1,4 +1,4 @@
-# Marine Winch Workshop — Supply Chain, Procurement & Capacity Analytics (Aug–Nov 2026)
+# Business Operations, Vendor & Cost Tracking Dashboard (Excel)
 
 **Tools:** Microsoft Excel (Relational Data Modeling, `SUMIFS`, `AVERAGEIFS`, `COUNTIF`, Dynamic KPI Cards, Executive Charting)  
 **Domain:** Manufacturing Operations, Inventory Control, Procurement & Finite Capacity Scheduling  
